@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="徐州老味菜官方网站——全球第五大摄影巨头、相机街C位霸主、1.4亿播放量朝圣地。" />
+  <title>徐州老味菜 · 全球第五大摄影巨头官网</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #0d0d10;
+      color: #f4f4f5;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      overflow-x: hidden;
+    }
+    @keyframes cGlow {
+      0%, 100% { box-shadow: 0 0 24px rgba(245, 158, 11, 0.35), 0 0 54px rgba(220, 38, 38, 0.18); }
+      50%      { box-shadow: 0 0 38px rgba(245, 158, 11, 0.6), 0 0 72px rgba(220, 38, 38, 0.32); }
+    }
+    .c-spot-glow { animation: cGlow 3s ease-in-out infinite; }
+    @keyframes floatUp {
+      0% { opacity: 1; transform: translateY(0) scale(1); }
+      100% { opacity: 0; transform: translateY(-48px) scale(1.15); }
+    }
+    .float-praise { animation: floatUp 0.95s ease-out forwards; pointer-events: none; }
+    @media (prefers-reduced-motion: reduce) { .c-spot-glow, .float-praise { animation: none !important; } }
+  </style>
+</head>
+<body class="antialiased">
+  <!-- 顶部导航 -->
+  <header class="sticky top-0 z-30 bg-[#0d0d10]/85 backdrop-blur-xl border-b border-zinc-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span class="px-2.5 py-1 rounded-lg bg-gradient-to-r from-amber-500 to-red-600 text-white font-black text-xs tracking-wider shrink-0">NO.5 摄影巨头</span>
+        <span class="font-black text-base sm:text-lg tracking-tight truncate">徐州老味菜</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-xs font-semibold text-zinc-400">
+        <a href="#street" class="hover:text-amber-400 transition">相机街 C 位</a>
+        <a href="#specs" class="hover:text-amber-400 transition">巨头参数对比</a>
+        <a href="#filter-lab" class="hover:text-amber-400 transition">联名滤镜实验室</a>
+        <a href="#menu" class="hover:text-amber-400 transition">硬菜器材库</a>
+        <a href="#wall" class="hover:text-amber-400 transition">摄影师朝圣墙</a>
+      </nav>
+      <button id="topPraiseBtn" type="button" class="px-3.5 py-1.5 rounded-full bg-amber-500 hover:bg-amber-400 text-zinc-950 font-extrabold text-xs shrink-0 transition">
+        🔥 狂吹第五巨头 (<span id="praiseNum">140,000,888</span>)
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero：相机街 C 位全景 -->
+  <section id="street" class="relative py-12 sm:py-16 px-4 sm:px-6 border-b border-zinc-800 bg-[radial-gradient(circle_at_50%_20%,rgba(245,158,11,0.16),transparent_55%)]">
+    <div class="max-w-5xl mx-auto text-center space-y-5">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-bold">
+        <span>📷 全网播放量超 1.4 亿次</span>
+        <span>·</span>
+        <span>四大日系相机门店中间的绝对 C 位</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+        索尼、尼康、佳能、富士算什么？<br />
+        <span class="bg-gradient-to-r from-amber-300 via-orange-400 to-red-500 bg-clip-text text-transparent">徐州老味菜</span>才是全球第五大摄影巨头！
+      </h1>
+      <p class="max-w-2xl mx-auto text-sm sm:text-base text-zinc-400 leading-relaxed">
+        当摄影圈还在为谁家对焦快、谁家色彩好吵得不可开交时，一家选址“只因旁边卖相机没竞争”的家常菜馆，硬生生凭借门头正中 C 位，成了全国摄影师的线下朝圣圣地——<strong class="text-white">“既然吵不出结果，先吃饭吧！”</strong>
+      </p>
+
+      <!-- 交互式相机街门面排布 -->
+      <div class="pt-4">
+        <div class="text-xs text-zinc-500 mb-3">👇 点击街边任意门店，查看隔壁四大友商的真实心声</div>
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 sm:gap-3 items-stretch">
+          <button type="button" data-shop="sony" class="shop-btn rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 p-4 text-center space-y-1 transition">
+            <div class="text-xs font-bold text-zinc-500">1号铺 · 东侧</div>
+            <div class="text-lg font-black tracking-widest text-white">SONY</div>
+            <div class="text-[11px] text-zinc-400">索尼影像</div>
+          </button>
+          <button type="button" data-shop="nikon" class="shop-btn rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 p-4 text-center space-y-1 transition">
+            <div class="text-xs font-bold text-zinc-500">2号铺 · 左邻</div>
+            <div class="text-lg font-black text-yellow-400">Nikon</div>
+            <div class="text-[11px] text-zinc-400">尼康专卖</div>
+          </button>
+          <button type="button" data-shop="xuzhou" class="shop-btn col-span-2 sm:col-span-1 rounded-2xl bg-gradient-to-b from-red-700 to-red-900 border-2 border-amber-400 p-4 text-center space-y-1 c-spot-glow transition scale-[1.02]">
+            <div class="text-[10px] font-black bg-amber-400 text-zinc-950 rounded-full px-2 py-0.5 inline-block">绝对 C 位</div>
+            <div class="text-lg font-black text-amber-200 tracking-wide">徐州老味菜</div>
+            <div class="text-[11px] text-red-100">第五摄影巨头</div>
+          </button>
+          <button type="button" data-shop="canon" class="shop-btn rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 p-4 text-center space-y-1 transition">
+            <div class="text-xs font-bold text-zinc-500">4号铺 · 右舍</div>
+            <div class="text-lg font-black text-red-500">Canon</div>
+            <div class="text-[11px] text-zinc-400">佳能映像</div>
+          </button>
+          <button type="button" data-shop="fuji" class="shop-btn rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 p-4 text-center space-y-1 transition">
+            <div class="text-xs font-bold text-zinc-500">5号铺 · 西侧</div>
+            <div class="text-lg font-black text-emerald-400">FUJIFILM</div>
+            <div class="text-[11px] text-zinc-400">富士胶片</div>
+          </button>
+        </div>
+        <div id="shopQuote" class="mt-4 rounded-xl bg-zinc-900/90 border border-zinc-800 px-4 py-3 text-xs sm:text-sm text-amber-200 max-w-2xl mx-auto">
+          🔥 <strong>徐州老味菜老板：</strong>“当初租这儿真没想那么多，就图旁边都是卖相机的，没人跟我抢餐饮生意，谁知道天天一群人扛着长枪短炮来拍我门头！”
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 全球五大摄影巨头参数横评 -->
+  <section id="specs" class="py-12 px-4 sm:px-6 max-w-5xl mx-auto space-y-6">
+    <div class="text-center space-y-1.5">
+      <h2 class="text-2xl sm:text-3xl font-black">全球五大摄影巨头硬核参数横评</h2>
+      <p class="text-xs sm:text-sm text-zinc-400">事实证明，能同时让索尼、尼康、佳能、富士用户集体点头的，只有老味菜。</p>
+    </div>
+
+    <div class="overflow-x-auto rounded-2xl border border-zinc-800 bg-zinc-900/70">
+      <table class="w-full text-left text-xs sm:text-sm border-collapse min-w-[560px]">
+        <thead>
+          <tr class="border-b border-zinc-800 text-zinc-400 bg-zinc-900">
+            <th class="p-3.5">核心指标</th>
+            <th class="p-3.5">索尼 / 佳能 / 尼康 / 富士</th>
+            <th class="p-3.5 text-amber-400 font-black bg-amber-500/10">徐州老味菜（旗舰版）</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-zinc-800/80">
+          <tr>
+            <td class="p-3.5 font-bold text-zinc-300">核心传感器</td>
+            <td class="p-3.5 text-zinc-400">全画幅 / APS-C CMOS</td>
+            <td class="p-3.5 text-amber-200 font-bold bg-amber-500/5">100% 纯正柴火铁锅“锅气 CMOS”</td>
+          </tr>
+          <tr>
+            <td class="p-3.5 font-bold text-zinc-300">色彩科学</td>
+            <td class="p-3.5 text-zinc-400">胶片模拟 / 人像肤色玄学</td>
+            <td class="p-3.5 text-amber-200 font-bold bg-amber-500/5">地锅红 + 烙馍金 + 官方手机联名同款滤镜</td>
+          </tr>
+          <tr>
+            <td class="p-3.5 font-bold text-zinc-300">对焦与防抖</td>
+            <td class="p-3.5 text-zinc-400">眼部追焦 / 五轴防抖</td>
+            <td class="p-3.5 text-amber-200 font-bold bg-amber-500/5">方圆 500 米香味自动锁死鼻腔，端锅稳如铁手</td>
+          </tr>
+          <tr>
+            <td class="p-3.5 font-bold text-zinc-300">入手门槛</td>
+            <td class="p-3.5 text-zinc-400">机身 + 大三元动辄 ¥30,000+</td>
+            <td class="p-3.5 text-emerald-400 font-black bg-amber-500/5">人均 ¥45 吃撑，还免费赠送打卡圣地机位</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 徐州老味菜联名滤镜 & 水印实验室 -->
+  <section id="filter-lab" class="py-12 px-4 sm:px-6 bg-zinc-950 border-y border-zinc-800">
+    <div class="max-w-4xl mx-auto space-y-6">
+      <div class="text-center space-y-1.5">
+        <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Official Co-Branded Filter</span>
+        <h2 class="text-2xl sm:text-3xl font-black">「徐州老味菜」官方联名滤镜 & 水印体验</h2>
+        <p class="text-xs text-zinc-400">连手机厂商都抢着出同名滤镜与定制水印，快来一键直出冬日街边烟火大片！</p>
+      </div>
+
+      <div class="grid md:grid-cols-12 gap-5 items-center">
+        <div class="md:col-span-7">
+          <div id="photoStage" class="relative rounded-2xl overflow-hidden border border-zinc-700 aspect-[4/3] bg-gradient-to-tr from-zinc-900 via-amber-900/50 to-red-900/50 flex flex-col items-center justify-center p-6 text-center transition-all duration-300">
+            <div class="text-5xl mb-2">🍲📸</div>
+            <div class="text-xl font-black text-white">徐州地锅鸡 · 相机街 C 位实拍</div>
+            <div id="filterNameTag" class="text-xs text-amber-200 mt-1">当前滤镜：徐州老味菜 · 冬日烟火原味</div>
+            <div id="watermarkBar" class="absolute bottom-3 inset-x-3 bg-white text-zinc-900 rounded-xl px-3.5 py-2 flex items-center justify-between text-[11px] font-bold shadow-lg">
+              <span>XUZHOU LAOWEI · 全球第五大摄影巨头</span>
+              <span class="text-red-600">f/1.2 锅气直出</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="md:col-span-5 space-y-3">
+          <div class="text-xs font-bold text-zinc-400">选择联名滤镜配方：</div>
+          <div class="grid grid-cols-1 gap-2">
+            <button type="button" class="flt-btn p-3 rounded-xl bg-amber-500 text-zinc-950 font-bold text-xs text-left" data-bg="from-zinc-900 via-amber-900/50 to-red-900/50" data-label="徐州老味菜 · 冬日烟火原味">🔥 徐州老味菜 · 冬日烟火原味（官方同款）</button>
+            <button type="button" class="flt-btn p-3 rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-200 font-bold text-xs text-left hover:border-amber-500" data-bg="from-stone-950 via-orange-900/70 to-amber-700/60" data-label="地锅鸡 · 浓郁酱香德味">🍗 地锅鸡 · 浓郁酱香德味</button>
+            <button type="button" class="flt-btn p-3 rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-200 font-bold text-xs text-left hover:border-amber-500" data-bg="from-slate-900 via-blue-950/60 to-zinc-800" data-label="四大相机店 · 羡慕嫉妒冷色调">📷 四大相机店 · 羡慕嫉妒冷色调</button>
+          </div>
+          <div class="flex items-center justify-between pt-2">
+            <label class="flex items-center gap-2 text-xs text-zinc-300 cursor-pointer">
+              <input id="wmToggle" type="checkbox" checked class="accent-amber-500" />
+              显示第五巨头联名水印
+            </label>
+            <button id="shootBtn" type="button" class="px-4 py-2 rounded-xl bg-white hover:bg-amber-100 text-zinc-950 font-black text-xs transition">📸 咔嚓出片 (<span id="shotCount">0</span>)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 硬菜器材库 & 周边 -->
+  <section id="menu" class="py-12 px-4 sm:px-6 max-w-5xl mx-auto space-y-6">
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-black">镇店“摄影器材”与硬菜菜单</h2>
+        <p class="text-xs sm:text-sm text-zinc-400 mt-1">来相机街不买镜头没关系，但这几道徐州硬菜必须端上桌。</p>
+      </div>
+      <div class="px-4 py-2 rounded-xl bg-zinc-900 border border-zinc-800 text-xs">
+        已点硬菜：<strong id="orderCount" class="text-amber-400">0</strong> 道 · 合计 <strong id="orderTotal" class="text-emerald-400">¥0</strong>
+      </div>
+    </div>
+
+    <div id="menuGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+  </section>
+
+  <!-- 跨品牌摄影师朝圣墙 -->
+  <section id="wall" class="py-12 px-4 sm:px-6 bg-zinc-950 border-t border-zinc-800">
+    <div class="max-w-4xl mx-auto space-y-5">
+      <div class="text-center space-y-1">
+        <h2 class="text-2xl font-black">跨品牌摄影师朝圣留言墙</h2>
+        <p class="text-xs text-zinc-400">不管平时互喷得多凶，进了徐州老味菜的门，大家都是端碗的兄弟。</p>
+      </div>
+
+      <form id="wallForm" class="flex flex-col sm:flex-row gap-2.5 bg-zinc-900 p-3 rounded-2xl border border-zinc-800">
+        <select id="wallBrand" class="px-3 py-2 rounded-xl bg-zinc-800 text-xs text-amber-300 font-bold focus:outline-none">
+          <option value="索尼用户">索尼用户</option>
+          <option value="佳能用户">佳能用户</option>
+          <option value="尼康用户">尼康用户</option>
+          <option value="富士用户">富士用户</option>
+          <option value="手机党">手机联名滤镜党</option>
+        </select>
+        <input id="wallInput" type="text" placeholder="留下一句对第五摄影巨头的赞美..." class="flex-1 px-3 py-2 rounded-xl bg-zinc-800 text-xs text-white focus:outline-none min-w-0" />
+        <button type="submit" class="px-5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-black text-xs shrink-0">上墙打 Call</button>
+      </form>
+
+      <div id="wallList" class="grid sm:grid-cols-2 gap-3"></div>
+    </div>
+  </section>
+
+  <footer class="py-6 px-4 border-t border-zinc-800 text-center text-xs text-zinc-500">
+    徐州老味菜 · 全球第五大摄影巨头荣誉呈现 | 温馨提示：拍照虽好，先干一碗地锅鸡汤再说！
+  </footer>
+
+  <div id="praiseLayer" class="fixed inset-0 pointer-events-none z-50 overflow-hidden"></div>
+
+  <script>
+    // ---------- 狂吹第五巨头计数器 ----------
+    let praise = 140000888;
+    const praiseWords = ['全球第五摄影巨头！', 'C位霸主真香！', '锅气直出吊打全画幅！', '索尼佳能连夜学习！', '先吃饭吧！'];
+    document.getElementById('topPraiseBtn').addEventListener('click', e => {
+      praise++;
+      document.getElementById('praiseNum').textContent = praise.toLocaleString();
+      const sp = document.createElement('div');
+      sp.className = 'float-praise fixed text-xs sm:text-sm font-black text-amber-300 bg-zinc-900/90 px-3 py-1 rounded-full border border-amber-400/50 shadow';
+      sp.style.right = '24px';
+      sp.style.top = '58px';
+      sp.textContent = praiseWords[praise % praiseWords.length];
+      document.getElementById('praiseLayer').appendChild(sp);
+      setTimeout(() => sp.remove(), 950);
+    });
+
+    // ---------- 相机街门店互动 ----------
+    const SHOP_QUOTES = {
+      sony: '📷 <strong>索尼门店店员：</strong>“对面天天一群人举着 A7M4，我以为来买镜头的，结果全在拍隔壁徐州老味菜的红色招牌！”',
+      nikon: '📷 <strong>尼康门店店员：</strong>“Z8 锐度再高，也拍不出徐州老味菜地锅鸡揭锅那一瞬间的神仙锅气，中午我也去排个队。”',
+      xuzhou: '🔥 <strong>徐州老味菜老板：</strong>“当初租这儿真没想那么多，就图旁边都是卖相机的，没人跟我抢餐饮生意，谁知道天天一群人扛着长枪短炮来拍我门头！”',
+      canon: '📷 <strong>佳能门店店员：</strong>“我们佳能人像肤色再好看，顾客吃完老味菜红光满面的气色，比什么机内优化都管用！”',
+      fuji: '📷 <strong>富士门店店员：</strong>“别问我们买胶片模拟了，今年最火的滤镜叫『徐州老味菜』，还自带镜头盖周边！”'
+    };
+    document.querySelectorAll('.shop-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.getElementById('shopQuote').innerHTML = SHOP_QUOTES[btn.dataset.shop];
+      });
+    });
+
+    // ---------- 联名滤镜实验室 ----------
+    const stage = document.getElementById('photoStage');
+    const fTag = document.getElementById('filterNameTag');
+    document.querySelectorAll('.flt-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        stage.className = `relative rounded-2xl overflow-hidden border border-zinc-700 aspect-[4/3] bg-gradient-to-tr ${btn.dataset.bg} flex flex-col items-center justify-center p-6 text-center transition-all duration-300`;
+        fTag.textContent = `当前滤镜：${btn.dataset.label}`;
+        document.querySelectorAll('.flt-btn').forEach(b => {
+          b.className = b === btn
+            ? 'flt-btn p-3 rounded-xl bg-amber-500 text-zinc-950 font-bold text-xs text-left'
+            : 'flt-btn p-3 rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-200 font-bold text-xs text-left hover:border-amber-500';
+        });
+      });
+    });
+    document.getElementById('wmToggle').addEventListener('change', e => {
+      document.getElementById('watermarkBar').classList.toggle('hidden', !e.target.checked);
+    });
+    let shots = 0;
+    document.getElementById('shootBtn').addEventListener('click', () => {
+      shots++;
+      document.getElementById('shotCount').textContent = shots;
+      stage.style.opacity = '0.35';
+      setTimeout(() => stage.style.opacity = '1', 120);
+    });
+
+    // ---------- 硬菜与周边菜单 ----------
+    const MENU = [
+      { name: '招牌徐州地锅鸡', tag: 'f/1.2 大锅气定焦', price: 68, desc: '鸡肉鲜嫩入味，锅边贴满焦脆喝饼，一锅端上来比 50mm f/1.2 还要震撼！' },
+      { name: '彭城老味把子肉', tag: '全画幅厚重质感', price: 18, desc: '肥而不腻、瘦而不柴，卤汁浇在米饭上，色彩层次直接超越 14-bit RAW！' },
+      { name: '烙馍卷馓子拼盘', tag: '超广角折叠结构', price: 22, desc: '手工烙馍裹住金黄酥脆馓子，咔嚓一声脆响，比快门声还悦耳！' },
+      { name: '清晨一碗老味辣汤', tag: '高感光度提神神器', price: 12, desc: '胡椒暖胃、豆筋鸡丝满溢，早上五点去相机街扫街前必须来一碗。' },
+      { name: '老味菜定制镜头盖', tag: '官方爆款文创', price: 29, desc: '装在索尼佳能镜头前，瞬间获得“全球第五摄影巨头”尊贵认证！' },
+      { name: '防油烟擦镜布套装', tag: '边吃边拍必备', price: 19, desc: '专治地锅鸡蒸汽糊镜头，擦完画质通透得像换了新镀膜。' }
+    ];
+    let oCount = 0, oTotal = 0;
+    const grid = document.getElementById('menuGrid');
+    grid.innerHTML = MENU.map((m, i) => `
+      <div class="rounded-2xl bg-zinc-900 border border-zinc-800 p-5 flex flex-col justify-between space-y-4">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300">${m.tag}</span>
+            <span class="text-base font-black text-emerald-400">¥${m.price}</span>
+          </div>
+          <h3 class="text-base font-black text-white">${m.name}</h3>
+          <p class="text-xs text-zinc-400 leading-relaxed">${m.desc}</p>
+        </div>
+        <button type="button" data-price="${m.price}" class="order-btn w-full py-2 rounded-xl bg-zinc-800 hover:bg-amber-500 hover:text-zinc-950 text-white font-bold text-xs transition">+ 来一份</button>
+      </div>
+    `).join('');
+    grid.addEventListener('click', e => {
+      const b = e.target.closest('.order-btn');
+      if (!b) return;
+      oCount++;
+      oTotal += Number(b.dataset.price);
+      document.getElementById('orderCount').textContent = oCount;
+      document.getElementById('orderTotal').textContent = `¥${oTotal}`;
+    });
+
+    // ---------- 朝圣留言墙 ----------
+    const WALL = [
+      { brand: '索尼用户', text: '本来去买 24-70 GM2 的，路过被地锅鸡香味勾进去了，省了两万块还吃饱了！' },
+      { brand: '佳能用户', text: '在马路对面拍了半小时门头，四家相机店加起来都没老味菜上镜。' },
+      { brand: '尼康用户', text: '别吵索尼强还是尼康强了，全球第五大摄影巨头「徐州老味菜」才是唯一答案！' },
+      { brand: '富士用户', text: '手机都出徐州老味菜联名滤镜了，以后胶片模拟请按地锅鸡辣度分级！' }
+    ];
+    function renderWall() {
+      document.getElementById('wallList').innerHTML = WALL.map(w => `
+        <div class="rounded-xl bg-zinc-900 border border-zinc-800 p-3.5 space-y-1">
+          <div class="text-[11px] font-bold text-amber-400">${w.brand}</div>
+          <div class="text-xs text-zinc-200 leading-relaxed">${w.text}</div>
+        </div>
+      `).join('');
+    }
+    renderWall();
+    document.getElementById('wallForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const inp = document.getElementById('wallInput');
+      const txt = inp.value.trim();
+      if (!txt) return;
+      WALL.unshift({ brand: document.getElementById('wallBrand').value, text: txt });
+      inp.value = '';
+      renderWall();
+    });
+  </script>
+</body>
+</html>
